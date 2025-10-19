@@ -1,0 +1,7 @@
+name: 'multi_channel_sales'
+version: '1.0'
+config-version: 2
+profile: 'multi_channel_sales_profile'
+source-paths: ["models"]
+model-paths: ["models"]
+seed-paths: ["seeds"]

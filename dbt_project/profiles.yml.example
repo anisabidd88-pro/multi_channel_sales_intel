@@ -1,0 +1,8 @@
+# Example dbt profiles.yml for sqlite (edit path)
+multi_channel_sales_profile:
+  target: dev
+  outputs:
+    dev:
+      type: sqlite
+      threads: 1
+      database: data/db.sqlite
